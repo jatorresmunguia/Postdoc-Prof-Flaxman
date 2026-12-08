@@ -1,6 +1,6 @@
 ---
 title: "RESEARCH AGENDA AND FUTURE LINES OF ACADEMIC WORK"
-subtitle: "A presentation prepared for the <br> Professor Seth Flaxman <br> Department of Computer Science <br> RPTU University Kaiserslautern-Landau"
+subtitle: "A presentation prepared for <br> Karlsruher Institut für Technologie (KIT)"
 author: "Juan Armando Torres Munguía, Ph.D."
 date: "December 8, 2026"
 date-format: "MMMM D, YYYY"
